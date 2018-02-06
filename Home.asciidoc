@@ -1,0 +1,5 @@
+## To add a video
+
+bin/addVideo <video>
+
+Will go into db table Media
